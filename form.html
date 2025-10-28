@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Таблиця</title>
+</head>
+<body>
+<h1> Проєктування та розробка веб-застосунків</h1>
+<h2>Лабораторна робота №1</h2>
+<h3>Виконав студент групи АнД-31 Запека А.С.</h3>
+<h4>Варіант №9</h4>
+<a href="index.html">На головну</a>
+<h3>Завдання</h3>
+<p>Необхідно розробити форму для введення результатів поточної сесії у веб-систему. Необхідно заповнити наступні дані:</p>
+<ul>
+    <li>
+        дані про студента, включають ПІБ, назву групи (вибирається із списку), оцінку за дисципліну (лише ціле значення від 0 до 100), дату проведення заліку або іспиту;
+    </li>
+    <li>
+        дані про залік або іспит, включають назву дисципліни(вибирається  із списку), перемикач це залік чи іспит, прізвище викладача;
+    </li>
+</ul>
+<form action="" method="POST">
+    <fieldset>
+        <legend>Дані студента</legend>
+        <label>ПІБ студента
+            <input id="student_name" type="text">
+        </label>
+        <label>Назва групи
+            <select>
+                <option>АнД-31</option>
+                <option>АнД-32</option>
+                <option>КН-31</option>
+                <option>КН-32</option>
+            </select>
+        </label>
+        <label>Оцінка за дисципліну
+            <input id="student_mark" type="number" min="0" max="100">
+        </label>
+        <br><br>
+        <label>Дата проведення іспиту (заліку)
+            <input id="exam_date" type="date">
+        </label>
+    </fieldset>
+    <fieldset>
+        <legend>Іспит(залік)</legend>
+        <label>Назва дисципліни
+            <select>
+                <option>ПВЗ</option>
+                <option>ПАТВД</option>
+                <option>ІАД</option>
+                <option>ІМАД</option>
+                <option>АЧР</option>
+            </select>
+        </label>
+        <p> Вид семестрового контролю
+            <br>
+            <label>Іспит
+                <input id="exam1" type="radio" name="exam">
+            </label>
+            <br>
+            <label>Залік
+                <input id="exam2" type="radio" name="exam">
+            </label>
+        </p>
+        <label>Прізвище викладача
+            <input id="teacher_name" type="text">
+        </label>
+    </fieldset>
+    <button type="submit">Відправити</button>
+</form>
+</body>
+</html>
